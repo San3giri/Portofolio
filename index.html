@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Pendidikan Agama Islam Modern</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Konfigurasi Font Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --color-primary: #5B21B6; /* Ungu gelap (Violet-800) */
+            --color-secondary: #C4B5FD; /* Ungu terang (Violet-300) */
+            --color-background: #1F2937; /* Dark Gray (Gray-800) */
+            --color-text: #F9FAFB; /* Light Gray (Gray-50) */
+            --color-card: #374151; /* Medium Dark Gray (Gray-700) */
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--color-background);
+            color: var(--color-text);
+        }
+        .section-title {
+            color: var(--color-secondary);
+            font-weight: 700;
+        }
+        .card-feature {
+            background-color: var(--color-card);
+            transition: transform 0.3s, box-shadow 0.3s;
+            border-bottom: 4px solid transparent;
+        }
+        /* Efek hover yang halus dan unik */
+        .card-feature:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+            border-bottom-color: var(--color-secondary);
+        }
+        .social-button {
+            transition: background-color 0.3s, transform 0.2s;
+        }
+        .social-button:hover {
+            transform: scale(1.02);
+            filter: brightness(1.2);
+        }
+        /* Style untuk Accordion */
+        .accordion-item {
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out, padding 0.3s ease-out;
+            padding: 0 1.5rem;
+        }
+        .accordion-item.active .accordion-content {
+            /* Atur nilai max-height yang cukup besar untuk konten apa pun */
+            max-height: 200px;
+            padding: 1rem 1.5rem 1.5rem 1.5rem;
+        }
+        .accordion-header .chevron {
+            transition: transform 0.3s;
+        }
+        .accordion-item.active .chevron {
+            transform: rotate(180deg);
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+
+    <div class="container mx-auto p-4 max-w-4xl">
+
+        <!-- Header / Tentang Kami (About Us) -->
+        <header class="text-center py-12">
+            <!-- Ganti 'placeholder' dengan URL gambar profil yang sesuai -->
+            <img src="https://placehold.co/120x120/5B21B6/C4B5FD?text=PAI" alt="Foto Profil" class="w-24 h-24 rounded-full mx-auto object-cover border-4 border-white shadow-lg">
+            <h1 class="text-3xl md:text-4xl font-extrabold mt-4 text-white">Tentang Kami</h1>
+            <p class="text-gray-300 mt-2 max-w-2xl mx-auto italic">
+                Mahasiswa pendidikan agama Islam dengan semangat memperoleh ilmu dan nilai-nilai keislaman untuk berkontribusi pada masyarakat.
+            </p>
+        </header>
+
+        <!-- Bagian Kelebihan (Features) -->
+        <section class="mb-16">
+            <h2 class="text-2xl section-title text-center mb-8 uppercase tracking-wider">Kelebihan Kami</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+                <!-- Card 1: Pengetahuan Mendalam -->
+                <div class="card-feature p-6 rounded-xl shadow-lg text-center border-l-4 border-gray-600">
+                    <!-- Icon: Buku/Ilmu -->
+                    <svg class="w-10 h-10 mx-auto mb-4 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.409 9.333 5 8 5c-4.286 0-7 3.5-7 8s2.714 8 7 8c1.333 0 2.832-.409 4-1.253M12 6.253C13.168 5.409 14.667 5 16 5c4.286 0 7 3.5 7 8s-2.714 8-7 8c-1.333 0-2.832-.409-4-1.253"></path></svg>
+                    <h3 class="font-semibold text-lg mb-2 text-white">Pengetahuan Mendalam</h3>
+                    <p class="text-sm text-gray-400">Mempelajari ajaran dan prinsip Islam dengan mendalam untuk memperkuat keyakinan dan keimanan.</p>
+                </div>
+
+                <!-- Card 2: Karakter yang Kuat -->
+                <div class="card-feature p-6 rounded-xl shadow-lg text-center border-l-4 border-gray-600">
+                    <!-- Icon: Bintang/Kualitas -->
+                    <svg class="w-10 h-10 mx-auto mb-4 text-yellow-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.152A1.5 1.5 0 0113.407 2.152l1.625 4.992h5.27a1.5 1.5 0 01.91 2.652l-4.298 3.125 1.625 4.992a1.5 1.5 0 01-2.428 1.76l-4.298-3.125-4.298 3.125a1.5 1.5 0 01-2.428-1.76l1.625-4.992-4.298-3.125a1.5 1.5 0 01.91-2.652h5.27l1.625-4.992z"></path></svg>
+                    <h3 class="font-semibold text-lg mb-2 text-white">Karakter yang Kuat</h3>
+                    <p class="text-sm text-gray-400">Membangun karakter yang bertujuan menghasilkan individu yang baik secara spiritual dan moral.</p>
+                </div>
+
+                <!-- Card 3: Menjadi Teladan -->
+                <div class="card-feature p-6 rounded-xl shadow-lg text-center border-l-4 border-gray-600">
+                    <!-- Icon: Panah/Pengaruh -->
+                    <svg class="w-10 h-10 mx-auto mb-4 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-3m0 0v-5m0 5L10 7L4 14l-4-4"></path><circle cx="9" cy="8" r="3"></circle><path d="M19 19c-1.105 0-2 .895-2 2s.895 2 2 2 2-.895 2-2-.895-2-2-2z"></path></svg>
+                    <h3 class="font-semibold text-lg mb-2 text-white">Menjadi Teladan</h3>
+                    <p class="text-sm text-gray-400">Menjadi teladan bagi masyarakat dalam berperilaku yang sesuai dengan ajaran Islam.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian Pertanyaan Umum (FAQ) - Menggunakan Accordion -->
+        <section class="mb-16">
+            <h2 class="text-2xl section-title text-center mb-8 uppercase tracking-wider">Pertanyaan Umum</h2>
+            <div id="accordion-container" class="space-y-4">
+                <!-- Item 1 -->
+                <div class="accordion-item bg-gray-700 rounded-lg shadow-md">
+                    <div class="accordion-header p-4 flex justify-between items-center cursor-pointer text-white hover:bg-gray-600 rounded-t-lg">
+                        <span class="font-medium">Apa itu Pendidikan Agama Islam?</span>
+                        <svg class="chevron w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </div>
+                    <div class="accordion-content">
+                        <p class="text-gray-300">Pendidikan Agama Islam (PAI) adalah upaya sadar dan terencana dalam menyiapkan peserta didik untuk mengenal, memahami, menghayati, hingga mengimani ajaran Islam, diikuti dengan tuntutan untuk menghormati agama lain dalam hubungan antar sesama dalam masyarakat.</p>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="accordion-item bg-gray-700 rounded-lg shadow-md">
+                    <div class="accordion-header p-4 flex justify-between items-center cursor-pointer text-white hover:bg-gray-600">
+                        <span class="font-medium">Mengapa Penting Belajar Agama Islam?</span>
+                        <svg class="chevron w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </div>
+                    <div class="accordion-content">
+                        <p class="text-gray-300">Pentingnya belajar PAI adalah untuk membentuk kepribadian yang beriman dan bertakwa, serta mampu menjalani hidup sesuai syariat Islam, yang juga menuntun pada etika sosial dan toleransi.</p>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="accordion-item bg-gray-700 rounded-lg shadow-md">
+                    <div class="accordion-header p-4 flex justify-between items-center cursor-pointer text-white hover:bg-gray-600">
+                        <span class="font-medium">Apakah Agama Islam Mempengaruhi Kehidupan Sehari-hari?</span>
+                        <svg class="chevron w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </div>
+                    <div class="accordion-content">
+                        <p class="text-gray-300">Ya, Islam adalah ajaran yang holistik, mengatur setiap aspek kehidupan mulai dari ibadah, etika berpakaian, cara bersosialisasi, bermuamalah (berbisnis), hingga menjaga lingkungan. Agama menjadi panduan moral dan praktis.</p>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="accordion-item bg-gray-700 rounded-lg shadow-md">
+                    <div class="accordion-header p-4 flex justify-between items-center cursor-pointer text-white hover:bg-gray-600">
+                        <span class="font-medium">Bagaimana Cara Mendalami Ilmu Agama Islam?</span>
+                        <svg class="chevron w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </div>
+                    <div class="accordion-content">
+                        <p class="text-gray-300">Mendalami ilmu Agama Islam melalui pembelajaran rutin, konsistensi, dan membaca literatur agama Islam.</p>
+                    </div>
+                </div>
+                 <!-- Item 5 -->
+                <div class="accordion-item bg-gray-700 rounded-lg shadow-md">
+                    <div class="accordion-header p-4 flex justify-between items-center cursor-pointer text-white hover:bg-gray-600">
+                        <span class="font-medium">Apakah Agama Islam Mengajarkan Kebaikan dan Toleransi?</span>
+                        <svg class="chevron w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </div>
+                    <div class="accordion-content">
+                        <p class="text-gray-300">Agama Islam mengajarkan nilai-nilai kebaikan, kasih sayang, dan toleransi terhadap sesama manusia..</p>
+                    </div>
+                </div>
+            </div>
+                <!-- Anda bisa menambahkan lebih banyak FAQ di sini -->
+            </div>
+        </section>
+
+        <!-- Bagian Kontak (Contact) -->
+        <section class="mb-16 text-center">
+            <h2 class="text-2xl section-title mb-8 uppercase tracking-wider">Hubungi Kami</h2>
+            <div class="flex flex-col md:flex-row justify-center items-center space-y-4 md:space-y-0 md:space-x-8">
+
+                <div class="flex items-center space-x-3 bg-gray-700 p-4 rounded-xl shadow-md">
+                    <!-- Icon: Telepon -->
+                    <svg class="w-6 h-6 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.5l1.5 5 2-2 1-1 3-3 1 1 3 3 1 1 2-2 1.5-5H19a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 11a1 1 0 110 2 1 1 0 010-2z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 11a1 1 0 110 2 1 1 0 010-2z"></path></svg>
+                    <div>
+                        <p class="text-sm text-gray-400">Telepon</p>
+                        <p class="font-medium text-white">0812-3042-2662</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center space-x-3 bg-gray-700 p-4 rounded-xl shadow-md">
+                    <!-- Icon: Email -->
+                    <svg class="w-6 h-6 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.84 5.233a2 2 0 002.32 0L21 8m-9 13a2 2 0 01-2-2V5a2 2 0 012-2h10a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h14"></path></svg>
+                    <div>
+                        <p class="text-sm text-gray-400">Email</p>
+                        <p class="font-medium text-white">ulum.150r@gmail.com</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Bagian Media Sosial -->
+        <section class="mb-16">
+            <h2 class="text-2xl section-title text-center mb-8 uppercase tracking-wider">Media Sosial Terpopuler</h2>
+            <div class="grid grid-cols-1 gap-4">
+
+                <a href="https://www.facebook.com/dancoku" class="social-button flex items-center justify-center p-3 rounded-xl shadow-lg bg-blue-700 text-white font-semibold">
+                    <!-- Icon Facebook -->
+                    <svg class="w-5 h-5 mr-3" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.675 3.325h-4.35c-.96 0-1.74.78-1.74 1.74v2.535h4.35l-.65 4.35h-3.7v10.44h-4.35V11.95h-2.535V7.595h2.535V5.015c0-2.85 1.74-4.59 4.35-4.59h3.7c.96 0 1.74.78 1.74 1.74v2.535z"/></svg>
+                    FACEBOOK
+                </a>
+
+                <a href="https://www.instagram.com/ulum_dr?igsh=NXUwcXN6dXhreWk0" class="social-button flex items-center justify-center p-3 rounded-xl shadow-lg bg-pink-600 text-white font-semibold">
+                    <!-- Icon Instagram -->
+                    <svg class="w-5 h-5 mr-3" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.013 4.85.077 1.488.07 2.12.28 2.65.495.526.215.975.492 1.385.902.41.41.687.859.902 1.385.215.53.425 1.164.495 2.65.064 1.266.077 1.646.077 4.85s-.013 3.584-.077 4.85c-.07 1.488-.28 2.12-.495 2.65-.215.526-.492.975-.902 1.385-.41.41-.687.859-.902 1.385-.53.215-1.164.425-2.65.495-1.266.064-1.646.077-4.85.077s-3.584-.013-4.85-.077c-1.488-.07-2.12-.28-2.65-.495-.526-.215-.975-.492-1.385-.902-.41-.41-.687-.859-.902-1.385-.215-.53-.425-1.164-.495-2.65-.064-1.266-.077-1.646-.077-4.85s.013-3.584.077-4.85c.07-1.488.28-2.12.495-2.65.215-.526.492-.975.902-1.385.41-.41.859-.687 1.385-.902.53-.215 1.164-.425 2.65-.495 1.266-.064 1.646-.077 4.85-.077zm0-2.163c-3.266 0-3.655.013-4.945.077-1.533.07-2.73.28-3.705.676-.985.418-1.78.995-2.583 1.798-.803.803-1.38 1.598-1.798 2.583-.396.975-.606 2.172-.676 3.705-.064 1.29-.077 1.678-.077 4.945s.013 3.655.077 4.945c.07 1.533.28 2.73.676 3.705.418.985.995 1.78 1.798 2.583.803.803 1.598 1.38 2.583 1.798.975.396 2.172.606 3.705.676 1.29.064 1.678.077 4.945.077s3.655-.013 4.945-.077c1.533-.07 2.73-.28 3.705-.676.985-.418 1.78-.995 2.583-1.798.803-.803 1.38-1.598 1.798-2.583.396-.975.606-2.172.676-3.705.064-1.29.077-1.678.077-4.945s-.013-3.655-.077-4.945c-.07-1.533-.28-2.73-.676-3.705-.418-.985-.995-1.78-1.798-2.583-.803-.803-1.598-1.38-2.583-1.798-.975-.396-2.172-.606-3.705-.676-1.29-.064-1.678-.077-4.945-.077zm0 5.836c-2.88 0-5.22 2.34-5.22 5.22s2.34 5.22 5.22 5.22 5.22-2.34 5.22-5.22-2.34-5.22-5.22-5.22zm0 8.583c-1.854 0-3.363-1.509-3.363-3.363s1.509-3.363 3.363-3.363 3.363 1.509 3.363 3.363-1.509 3.363-3.363 3.363zm7.15-8.868c-.604 0-1.096.492-1.096 1.096s.492 1.096 1.096 1.096 1.096-.492 1.096-1.096-.492-1.096-1.096-1.096z"/></svg>
+                    INSTAGRAM
+                </a>
+
+                <a href="https://youtube.com/@kereaktiff?si=gRPWtb0jO5t6vc0M" class="social-button flex items-center justify-center p-3 rounded-xl shadow-lg bg-red-600 text-white font-semibold">
+                    <!-- Icon Youtube -->
+                    <svg class="w-5 h-5 mr-3" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M21.5 8.3c-.2-.7-.8-1.3-1.5-1.5C18.4 6.3 12 6.3 12 6.3s-6.4 0-8 .5c-.7.2-1.3.8-1.5 1.5C2 10 2 12 2 12s0 2 .5 3.7c.2.7.8 1.3 1.5 1.5 1.6.5 8 .5 8 .5s6.4 0 8-.5c.7-.2 1.3-.8 1.5-1.5.5-1.7.5-3.7.5-3.7s0-2-.5-3.7zM10 16.3V8.3l6.5 4-6.5 4z"/></svg>
+                    YOUTUBE
+                </a>
+
+                <a href="https://bukabloker.blogspot.com/?m=1&fbclid=PAb21jcANgP3lleHRuA2FlbQIxMQABp_cLmNJj3EgqSO4KcFtj_3ooRy7Cpuih9chon6gxQN_lgpIGxTlzTrTYKXS0_aem_3lmZDY8YyqkS1SezSubz8w" class="social-button flex items-center justify-center p-3 rounded-xl shadow-lg bg-indigo-700 text-white font-semibold">
+                    <!-- Icon Blog/Dokumen -->
+                    <svg class="w-5 h-5 mr-3" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 4H5c-1.11 0-2 .9-2 2v12c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.89-2-2-2zm-1 14H6V6h12v12zM9 8h6v2H9zM9 12h6v2H9zM9 16h6v2H9z"/></svg>
+                    BLOG PENDIDIKAN
+                </a>
+
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="text-center py-8 border-t border-gray-700">
+            <p class="text-gray-500 text-sm">© 2025. Hak Cipta Dilindungi. Dibuat @ulum.Dr.</p>
+        </footer>
+
+    </div>
+
+    <!-- Script JavaScript untuk fungsi Accordion -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const accordionItems = document.querySelectorAll('.accordion-item');
+
+            accordionItems.forEach(item => {
+                const header = item.querySelector('.accordion-header');
+                const content = item.querySelector('.accordion-content');
+
+                header.addEventListener('click', () => {
+                    // Tutup semua item kecuali yang sedang diklik (hanya satu yang bisa terbuka)
+                    accordionItems.forEach(otherItem => {
+                        if (otherItem !== item && otherItem.classList.contains('active')) {
+                            otherItem.classList.remove('active');
+                            otherItem.querySelector('.accordion-content').style.maxHeight = 0;
+                            // Reset padding
+                            otherItem.querySelector('.accordion-content').style.padding = '0 1.5rem';
+                        }
+                    });
+
+                    // Toggle item yang sedang diklik
+                    item.classList.toggle('active');
+                    if (item.classList.contains('active')) {
+                        // Buka: atur maxHeight berdasarkan tinggi konten (scrollHeight)
+                        // Ditambah 30px untuk buffer padding atas dan bawah (1rem + 1.5rem = 40px, tapi 30 cukup)
+                        content.style.maxHeight = content.scrollHeight + 30 + "px"; 
+                    } else {
+                        // Tutup
+                        content.style.maxHeight = 0;
+                        // Reset padding
+                        content.style.padding = '0 1.5rem';
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+
+</html>
